@@ -16,4 +16,10 @@ The three QE executables printed their startup banners and waited for input. The
 
 QE is the native Windows bundle installed alongside the Conda environment. The upstream QE-SSP inputs and pseudopotential hash are recorded in [SOURCES.md](../runs/graphene/SOURCES.md).
 
-Pending for submission: dedicated graphene agent and research skills verification, Telegram health check, and GitHub repository URL.
+## OpenClaw and Telegram verification
+
+- The dedicated graphene agent is configured.
+- OpenClaw lists dft-qe, graphene-research, and pymatgen-structure as ready and visible to the graphene agent.
+- The live Telegram channel probe reports that the existing bot is running, connected, and works. Its default route points to the main agent.
+- Pending: an interactive health-check response from the graphene agent in Telegram, and the GitHub repository URL.
+
