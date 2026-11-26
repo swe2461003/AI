@@ -1,0 +1,23 @@
+# QE outputs and scratch
+runs/**/tmp/
+*.save/
+*.wfc*
+*.mix*
+# Large raw outputs may be archived separately; preserve references and hashes
+.DS_Store
+.env
+*.key
+
+# Local configuration and generated outputs
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.token
+runs/**/*.out
+runs/**/*.err
+
+# Upstream examples are fetched separately from the recorded source
+runs/graphene/bands/*.in
+runs/graphene/edos/*.in
+runs/graphene/pseudo/*.UPF
