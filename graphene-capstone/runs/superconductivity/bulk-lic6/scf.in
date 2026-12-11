@@ -1,0 +1,27 @@
+&CONTROL
+ calculation='scf', prefix='lic6', outdir='./tmp', pseudo_dir='../pseudo'
+/
+&SYSTEM
+ ibrav=0, nat=7, ntyp=2, ecutwfc=65, ecutrho=260, nbnd=24,
+ occupations='smearing', smearing='mv', degauss=0.01, input_dft='LDA'
+/
+&ELECTRONS
+ conv_thr=1.0d-9, mixing_beta=0.3
+/
+CELL_PARAMETERS angstrom
+4.2900000000 0 0
+-2.1450000000 3.7152489822 0
+0 0 3.66
+ATOMIC_SPECIES
+C 12.011 C.pz-hgh.UPF
+Li 6.94 Li.pz-hgh.UPF
+ATOMIC_POSITIONS crystal
+C 0.3333333333 0.0000000000 0.5
+C 0.3333333333 0.3333333333 0.5
+C 0.0000000000 0.3333333333 0.5
+C 0.6666666667 0.0000000000 0.5
+C 0.6666666667 0.6666666667 0.5
+C 0.0000000000 0.6666666667 0.5
+Li 0 0 0.0000000000
+K_POINTS automatic
+14 14 8 0 0 0

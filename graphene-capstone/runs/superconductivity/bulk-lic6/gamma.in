@@ -1,0 +1,3 @@
+LiC6 Gamma phonon
+&INPUTPH prefix='lic6', outdir='./tmp', fildyn='lic6.gamma.dyn', tr2_ph=1.0d-12, ldisp=.false. /
+0 0 0
